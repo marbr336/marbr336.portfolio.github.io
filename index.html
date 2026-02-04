@@ -38,13 +38,12 @@
 
         /* Navigation */
         nav {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
+            background: var(--white);
+            box-shadow: var(--shadow);
             position: fixed;
-            width: 100%;
             top: 0;
+            width: 100%;
             z-index: 1000;
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
         }
 
         .nav-container {
@@ -59,6 +58,14 @@
             font-weight: 700;
             color: var(--primary-color);
             text-decoration: none;
+        }
+
+        .nav-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary-color);
         }
 
         .nav-links {
@@ -99,6 +106,29 @@
             padding: 120px 0 80px;
             text-align: center;
             color: white;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 25%;
+            border: 4px solid var(--white);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-text {
+            text-align: center;
         }
 
         .hero h1 {
@@ -335,6 +365,21 @@
                 display: none;
             }
 
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-image {
+                width: 100px;
+                height: 100px;
+            }
+
             .hero h1 {
                 font-size: 2.5rem;
             }
@@ -377,8 +422,13 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="container">
-            <h1>Hello, I'm Bruno</h1>
-            <p class="subtitle">BTS Cloud Computing Student</p>
+            <div class="hero-content">
+                <img src="images/0M4A0133-Enhanced-NR.jpg" alt="Profile" class="hero-image">
+                <div class="hero-text">
+                    <h1>Hello, I'm Bruno</h1>
+                    <p class="subtitle">BTS Cloud Computing Student</p>
+                </div>
+            </div>
             <p class="hero-description">
                 This is where I showcase my projects and skills.
             </p>
